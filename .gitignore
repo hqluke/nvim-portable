@@ -1,0 +1,6 @@
+# Undo history now lives in stdpath("state"), but ignore it here too in case an
+# older config wrote into the repo.
+undodir/
+
+# Machine-local overrides (not tracked; see lua/config/env.lua for env vars)
+lua/config/local.lua
